@@ -51,14 +51,13 @@ npm start
 ## Same prompt, different local models
 
 The prompt in `prompts/snake.md` was run as a model comparison on the same
-machine and same serving stack. Five local presets were on the box, including
+machine and same serving stack. Four local presets were on the box, including
 one community fine-tune.
 
 | Model | Preset context | Result |
 |---|---:|---|
 | `Gemma4-26B` | 64K | tested |
 | `Qwen3.6-35B-A3B-UD-Q4_K_M` | 64K | tested |
-| `Qwen3.8-35B-A3B-APEX-I-Quality` | 64K | tested |
 | `Qwen4-35B-A3B-Q4_K_M` | 64K | **best result — shipped in this repo** |
 | community Qwen3.6 fine-tune | 64K | tested |
 
