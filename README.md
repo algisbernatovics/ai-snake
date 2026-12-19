@@ -3,6 +3,8 @@
 A finished Next.js snake game generated from **one prompt** by a local
 `Qwen4-35B-A3B-Q4_K_M` model running on a two-GPU desktop PC.
 
+**Live demo:** [llama-snake.vercel.app](https://llama-snake.vercel.app)
+
 ![Snake screenshot](assets/screenshot.png)
 
 Built on 2026-12-12 with the Hermes Agent CLI talking to a local `llama-server`
@@ -136,8 +138,9 @@ assets/             screenshot
 - Best score uses `localStorage`, so it is per browser profile.
 - `npm run typecheck` and `npm run build` pass on Node 22 with the lockfile in
   this repo.
+- Live demo: <https://llama-snake.vercel.app> (Vercel, `llama-snake` project).
 - Possible next steps: decouple game logic into pure functions with unit tests,
-  add keyboard-focus handling for mobile browsers, and add a live demo deploy.
+  add keyboard-focus handling for mobile browsers, improve input accessibility.
 
 ## License
 
